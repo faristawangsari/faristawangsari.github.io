@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marby & Elm | Studio Desain & Letterpress London</title>
+    <style>
+        /* Tipografi & Variabel */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600&display=swap');
+
+        :root {
+            --primary: #FF477E; /* Warna Vibrant Pink khas Marby & Elm */
+            --secondary: #2D3142;
+            --bg: #FFF9F5; /* Krem kertas halus */
+            --text: #333;
+            --accent: #FF8A5B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+            background: white;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5rem 5%;
+            min-height: 80vh;
+            gap: 2rem;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+        }
+
+        .hero-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 20px 20px 0 var(--primary);
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        /* Produk/Layanan Grid */
+        .services {
+            padding: 5rem 5%;
+            background: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            padding: 2rem;
+            border: 2px solid #eee;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            background: var(--bg);
+        }
+
+        .card h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            background: var(--secondary);
+            color: white;
+        }
+
+        .address-box {
+            margin-top: 2rem;
+            padding: 2rem;
+            border: 1px dashed white;
+        }
+
+        /* Footer */
+        footer {
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            background: #fff;
+            border-top: 1px solid #eee;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .hero-content p { margin: 0 auto 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Marby & Elm</div>
+        <div style="font-weight: 600; color: var(--secondary);">LONDON</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Seni Cetak Tradisional dalam Warna Modern.</h1>
+            <p>Studio desain keluarga yang mengkhususkan diri pada letterpress, alat tulis khusus, dan pernak-pernik unik langsung dari jantung kota London.</p>
+            <a href="#about" class="btn">Lihat Koleksi</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1589118949245-7d38baf380d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Stationery Design">
+        </div>
+    </section>
+
+    <section id="about" class="services">
+        <h2 class="section-title">Kerajinan Kami</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Letterpress</h3>
+                <p>Menggunakan mesin cetak kuno untuk memberikan tekstur dan kedalaman yang tidak bisa ditiru oleh printer digital.</p>
+            </div>
+            <div class="card">
+                <h3>Bespoke Design</h3>
+                <p>Kami merancang undangan dan identitas visual yang mencerminkan kepribadian unik Anda dengan sentuhan artisanal.</p>
+            </div>
+            <div class="card">
+                <h3>Curated Goods</h3>
+                <p>Dari lilin beraroma hingga buku catatan handmade, setiap item dipilih untuk membawa keceriaan di meja kerja Anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem;">Kunjungi Studio Kami</h2>
+        <p>Rasakan aroma tinta dan tekstur kertas berkualitas di toko fisik kami di Exmouth Market.</p>
+        
+        <div class="address-box">
+            <p><strong>MARBY & ELM LTD</strong></p>
+            <p>53 Exmouth Market</p>
+            <p>LONDON, EC1R 4QL</p>
+            <p>United Kingdom</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Marby & Elm Ltd. Seluruh hak cipta dilindungi.</p>
+        <p style="margin-top: 5px;">Hubungi kami: <a href="mailto:testdevtool@gmail.com" style="color: var(--primary); text-decoration: none;">testdevtool@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>
